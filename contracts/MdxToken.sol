@@ -5,7 +5,7 @@ import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
 import "@openzeppelin/contracts/access/Ownable.sol";
 
 contract MdxToken is ERC20("MDX Token", "MDX"), Ownable {
-    uint256 private constant maxSupply = 100000000 * 1e18;     // the total supply
+    uint256 private constant maxSupply = 50000000 * 1e18;     // the total supply
     address public minter;
 
     // mint with max supply
